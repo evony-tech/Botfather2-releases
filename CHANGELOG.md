@@ -2,6 +2,15 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.9 (2026-11-28)
+
+### New
+- **Market history takes far less disk:** every price snapshot is kept for the last hour, one a minute back to 24 hours, one an hour back to 7 days, and after that each day's high and low. The first cleanup shrinks a server's market file from hundreds of MB to a few MB.
+- **Trading numbers are no longer saved to disk:** open orders, fills and purchases are kept in memory from when the app starts (24h Activity, Trading Play's fill checks, your own trades on the price chart). The old saved trade history is removed. Restarting the app starts the counts again.
+- **Trade reports are never saved** in the local report store; an account's **Delete trading reports** alone decides whether they are deleted from the game.
+
+_Restarts the engine: accounts log in again within about a minute._
+
 ## 0.9.8 (2026-11-28)
 
 ### New
