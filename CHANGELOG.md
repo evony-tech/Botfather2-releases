@@ -2,6 +2,15 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.11 (2026-11-29)
+
+### New
+- **Botfather2 is the AI agents' one front door:** agents connect to the app's MCP (Settings -> Advanced) at one fixed address for the whole fleet, and the app passes each call on to the engine that hosts the account. New **get_events** tool: what the accounts have been doing since the app started (chat, logins, disconnects, updates), kept in memory only.
+- **City buttons** on the account page run left to right by city id, highest first, and the highest-id city opens by default.
+- **Incoming attacks:** a city's button blinks with a red overlay while a hostile army is on its way to it.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.10 (2026-11-28)
 
 ### New
