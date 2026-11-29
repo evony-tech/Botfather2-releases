@@ -2,6 +2,17 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.8 (2026-11-28)
+
+### New
+- **Reports are handled the way NeatBot handles them:** each new report is read (marked read in the game); returning troops', transport, reinforcement and construction reports are deleted, and won NPC and valley attacks too unless a `keepreports` goal line keeps them (by item or troop loss); everything else stays. Kept army reports go to the Report Log in NeatBot's words (`ATT`, `DEFENSE`, `BACK`, `WON ITEM: ...`, `... TROOP LOSS`) -- click a line to open the report.
+- **Every report is saved on this computer first**, before anything is deleted from the game, and kept 30 days (Settings → Logs). **Reports → Saved** lists them with filters (box, kind, city, coordinates, player, alliance, text, dates) and opens any of them.
+- **NeatBot's report settings** on Settings → Logs: Show alliance war reports (checked every 5 minutes), Suppress trading messages, Suppress NPC/valley attack messages, Suppress use amulet messages. Trade reports are deleted only for accounts with **Delete trading reports** on.
+- **More of NeatBot's log lines:** builds, research, troops, walls, food, tax, heroes, quests, trades, transfers, NPC and war attacks, and `Reconnect in 31m:15 (at <time>)`.
+- **Goals and scripts closer to NeatBot:** build lines run in NeatBot's order (the first line that can act goes; one that can't be placed waits), `t`/`%` amounts, `keepreports`, `resourcetype`, `config autobuild`/`autoresearch`; scripts get `GetChat()`, `xml()`'s E4X methods, and commands `quickmail`, `readmail`, `searchplayers`, `reject`, `relations`, `oldwho`, `servertimeadjust`, `boot`/`kick`.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.7 (2026-11-26)
 
 ### New
