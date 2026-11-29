@@ -2,6 +2,14 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.10 (2026-11-28)
+
+### New
+- **The engine is now an MCP server:** Botfather2 drives every engine it starts over MCP (logins, every account action, events), and AI agents can connect to a running engine directly on this computer, with a token. Agents are held to each account's AI permission switches; reads are always allowed and every agent call is logged.
+- Engines started by an older version keep working as they are: they are re-attached without logging anything out, and the new connection is used from the next time an engine starts.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.9 (2026-11-28)
 
 ### New
