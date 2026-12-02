@@ -2,6 +2,22 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.12 (2026-12-02)
+
+### New
+- **Marching:** each army's row has a progress bar under its time left, and every column sorts by clicking its heading.
+- **Items -> Buffs:** compact rows like NeatBot's, with 'More than a year' / 'More than N years' times; both columns sort by clicking their headings.
+- **Chat:** lines read `<hh:mm>[lord]: message`; World is green, Beginner dark green, Alliance blue, and private messages sent to you show in pink in every channel.
+- **Roster:** an account paused because another user logged in shows a yellow dot; hover it for the reconnect countdown.
+- **Scripts:** with debug on, loops write their counter to the City log (Loop 2/5, Loop end).
+
+### Fixes
+- **config abandon:1** now strips the city right away (cancel queues, disband troops, destroy walls, then tax and levy if loyalty is still above 0); comfort, tax changes, troop training and wall building stop in that city while it runs.
+- **Resources -> Incoming** counts transports between your own cities, and shows incoming gold.
+- After **resetgoals** or **loadgoals**, the City log no longer says the account-wide goals are running.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.11 (2026-11-29)
 
 ### New
