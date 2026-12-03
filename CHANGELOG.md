@@ -2,6 +2,17 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.15 (2026-12-02)
+
+### New
+- **Wiki window:** the Wiki opens in its own window instead of over the roster -- the Wiki button and F1 (from any window) open it or bring it forward.
+- **Wiki contents tree:** categories and subcategories down the left that open and close, like the wiki site's -- a page shows under each category it belongs to, Goals has an All Goals list, and the tree opens to the page you're reading. Drag the divider to resize it; double-click it to hide it.
+
+### Fixes
+- **Wiki:** page tags show under the title and are searchable.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.14 (2026-12-02)
 
 ### New
