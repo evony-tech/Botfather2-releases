@@ -2,6 +2,13 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.13 (2026-12-02)
+
+### Fixes
+- **Captured cities:** the account details page now adds a captured city to the account that took it and removes it from the account that lost it, without a restart.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.12 (2026-12-02)
 
 ### New
