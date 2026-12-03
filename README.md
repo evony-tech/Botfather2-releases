@@ -111,7 +111,7 @@ NEAT's script language: variables, expressions, control flow, functions, the gam
 
 ### Server-wide data
 Scheduled scans, set up per server on the **Tasks** page:
-- **Markets:** price history and charts, Trading Play, and buying up market dumps.
+- **Markets:** price history and charts, and buying up market dumps.
 - **Rankings:** every player, alliance and hero on a server. Prestige changes over 24 hours and 7 days, and when each player was last active.
 - **Map:** the whole server map, colored by your diplomacy (yours, allies, neutral, enemies). You can search for players and alliances.
 - **Cities** and **Heroes** pages: every city and hero across your fleet in one table.

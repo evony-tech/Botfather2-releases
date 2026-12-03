@@ -2,6 +2,22 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.14 (2026-12-02)
+
+### New
+- **Wiki:** the NeatBot wiki inside Botfather2 -- a **Wiki** button in the nav bar with search and contents, and **Edit on GitHub** / **View on GitHub** on every page. It downloads only when the wiki has changed.
+- **F1 looks it up:** highlight a word in the goals or scripts box, in chat or anywhere else and press **F1** -- the Wiki opens on it (with nothing highlighted in a goals or scripts box, it looks up the word the cursor is in).
+- **AI agents** can search and read the wiki too (`wiki_search`, `wiki_read`).
+- **Holiday renewals are picked up:** an account reloads itself shortly after its holiday ends, so a holiday the game renewed by itself shows as on holiday again.
+
+### Fixes
+- **Numbers:** t / b / m with two decimals for big numbers, the whole number under a million (no more k).
+- **Resources:** a march's cargo comes off the sending city as soon as the march leaves, instead of 15-30 seconds later.
+- **Captured cities:** both account pages update when a city changes hands (fixed in 0.9.13; a held-back update could still put the city back).
+- **Console theme:** the update banner's Restart now button is readable, and the roster no longer scrolls sideways.
+
+_Restarts the engine: accounts log in again within about a minute._
+
 ## 0.9.13 (2026-12-02)
 
 ### Fixes
@@ -46,7 +62,7 @@ _Restarts only the app window; accounts on a detached engine stay online._
 
 ### New
 - **Market history takes far less disk:** every price snapshot is kept for the last hour, one a minute back to 24 hours, one an hour back to 7 days, and after that each day's high and low. The first cleanup shrinks a server's market file from hundreds of MB to a few MB.
-- **Trading numbers are no longer saved to disk:** open orders, fills and purchases are kept in memory from when the app starts (24h Activity, Trading Play's fill checks, your own trades on the price chart). The old saved trade history is removed. Restarting the app starts the counts again.
+- **Trading numbers are no longer saved to disk:** open orders, fills and purchases are kept in memory from when the app starts (24h Activity and your own trades on the price chart). The old saved trade history is removed. Restarting the app starts the counts again.
 - **Trade reports are never saved** in the local report store; an account's **Delete trading reports** alone decides whether they are deleted from the game.
 
 _Restarts the engine: accounts log in again within about a minute._
