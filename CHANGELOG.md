@@ -2,6 +2,61 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.19 (2026-12-04)
+
+### New
+- **Bad goals are spelled out:** Apply writes every goal line that isn't understood to the City log in red -- which goal set (Prepends, Alliance prepends, City goals, Append goals), the line number, the line and why -- before NeatBot's "There were FATAL ERRORS in goals!".
+- **Load default** in the account window's Prepends / Alliance prepends / Append goals editor (Settings > Goals has it too).
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
+## 0.9.18 (2026-12-04)
+
+### New
+- **Goal variables:** `set name value` makes `%name%` read as the value in every goal line after it, as in NeatBot -- the Prepends, then the Alliance prepends, the city's own goals and the Append goals, so a city's own `set` overrides its alliance's.
+- **Default buttons** on the Prepends, Alliance prepends and Append goal sets load a starting text: `set keepres ...` in the Prepends, `set rescity x,y` in the Alliance prepends (resources only ship to alliance members), and `keepresources %rescity% %keepres%` in the Append goals. Saving the example coordinates asks first.
+- **Safe shipping:** resources are never sent to another account's city whose owner has more than 3x your prestige (they would be plundered), or where the game doesn't offer Transport -- from goals and scripts alike, with the reason in the log. The check is read fresh from the map and kept for 10 minutes.
+
+### Fixes
+- **City buttons:** a city with goal errors (or no goals) is a solid yellow with black text in every theme; broken gates solid orange.
+- **Dark and Console themes:** the selected Goals / Script / Debug Settings, Log, Chat and Items tabs and a switched-on Debug glow instead of a solid fill.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
+## 0.9.17 (2026-12-03)
+
+### New
+- **Account Status notifications:** a new **Account Status** target per server on the Communications page (Discord webhook or Telegram chat). It posts accounts going online, offline or stopped, and going on holiday, as one message a minute per server; an account that drops and is back within 3 minutes is not posted.
+
+### Fixes
+- **Holiday button:** cancels research in every city too, before asking the game for the holiday.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
+## 0.9.16 (2026-12-03)
+
+### New
+- **NeatBot's layout on the account page:** the city tabs, columns, row colours and wording now follow NeatBot tab by tab -- city buttons read like `TRI(505,626)` with `*` on the capital, Resources has NeatBot's Needed and Reserved columns in its order, Troops has Total / In City / Queue / Goal / Remain / % Rem / Inward / Outward / Reinfs.
+- **Troops and Fortifications:** NeatBot's names with their goal and script abbreviations -- Worker (wo) ... Catapult (cp), Trap (tra) ... Trebuchet (tre) -- and a hover card per unit with its description, costs and stats. Type 18 is called Trebuchet everywhere (`rockfall` still works in goals and scripts).
+- **Extra:** incoming armies are labelled and coloured as NeatBot does: junk attack, scout bomb, attack, scout, reinforce, transport, with big and horde for large ones.
+- **Buildings and Academy:** NeatBot's order, names and row colours, and the goal engine's next step (Next / Checking / Need space / Waiting).
+- **Info:** NeatBot's rows in its order, adding Status (the map zone), Gates with the broken-gate countdown, Praying / Disaster Relief, Next Comfort and Next Levy. The bot's own row is now called Castle Status.
+- **Heroes:** NeatBot's columns (#, Pts, Buff) and plain Promote / Demote / Fire / Recall / Persuade / Release buttons; the hero the Academy is training shows in cyan.
+- **Mail:** write, reply and forward; select messages and delete them; mail the whole alliance at once.
+- **Alliance and friends:** member rank changes, expel, invites and applications; add to Friends List / Blocklist from a member's row; a View card for friends; Rank, Sex and Honor columns. **Packages:** Claim, and each package's status on its row.
+- **Statistics:** Alliance and City rankings with search and paging.
+- **Valleys:** Build City, Build NPC and their Cancel buttons on a flat; the `buildnpc` and `cancelbuildnpc` script commands.
+- **Items:** a hover card with each item's name, price and description, and Show all items. **Reports:** Unread only and Select all. **Map:** the hover card shows the flag and how you stand with the owner.
+- **Info bar:** hover Reports for Army / Trade / Other and Mail for Inbox / System; the server clock.
+
+### Fixes
+- **Scripts:** an unknown goto/gosub/loop label stops the script when that line runs, as NeatBot does, instead of refusing to load it.
+- **Goals:** NeatBot's warning lines for an invalid or repeated troop or farmingpolicy switch; a repeated switch is no longer silently overwritten.
+- **Fortifications** tab no longer fails to open.
+- A bare `buildnpc 5` line is now the script command; set the goal with `config buildnpc:5`.
+
+_Restarts the engine: accounts log in again within about a minute._
+
 ## 0.9.15 (2026-12-02)
 
 ### New
