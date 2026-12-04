@@ -2,6 +2,14 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.20 (2026-12-04)
+
+### Fixes
+- **Report log:** battle results and troops-returned lines went to System chat when the server put its clock in front of them; they go to the Report log again (troops returned also to the city's log).
+- **Marching tab:** armies already out when an account logs in show at once -- before, the tab, rally-slot counts and goals saw none until a march next set out or landed.
+
+_Restarts the engine: accounts log in again within about a minute._
+
 ## 0.9.19 (2026-12-04)
 
 ### New
