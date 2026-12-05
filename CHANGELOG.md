@@ -2,6 +2,16 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.22 (2026-12-05)
+
+### New
+- **Close all windows** button on every window's title bar (right of the power button): closes every account window and the Logs and Wiki windows, never the main window. The accounts keep running.
+
+### Fixes
+- **Engine memory:** a city's resource changes are sent on their own instead of the whole city each time, every message is built once, and goals read the cities they already have instead of asking for all of them every 10 seconds -- far less memory churn on busy trading accounts.
+
+_Restarts the engine: accounts log in again within about a minute._
+
 ## 0.9.21 (2026-12-05)
 
 ### New
