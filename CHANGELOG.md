@@ -2,6 +2,23 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.23 (2026-12-05)
+
+### New
+- **End holiday** button on an account that is on holiday: says how long the holiday has left, asks, then ends it and logs the account out and back in.
+- **Proxies** opens in a window of its own.
+- **Alliance > Members:** sort by any column heading.
+
+### Fixes
+- **City log reads like NeatBot's:** one "<command> - starting march to (x,y) with ..., arrival @:hh:mm:ss in ..." line per march from a script, the step-by-step detail only with the script's Debug on, and "Script stopped" at the end; at login "Goals successfully set" and "Castle Name(x,y) is a Food City"; "Gate Control: ..." when the gate opens or closes, and the War town reminder.
+- **Empty lists** show their grid with the column headings instead of a line of text (Blocklist, alliance lists, marches, heroes, quests ...); an empty Reports log is a blank box.
+- **Friends List / Blocklist** buttons are small icons.
+- **Statistics > Alliance:** a smaller View button, and View shows the alliance's intro.
+- **Log ✕** empties the account's log for good, not just until the window reopens.
+- **Close all windows** has its own icon, and closes the Proxies window too.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.22 (2026-12-05)
 
 ### New
