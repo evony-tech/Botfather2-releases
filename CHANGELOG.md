@@ -2,6 +2,24 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.21 (2026-12-05)
+
+### New
+- **Reports page** (sidebar): every account's player-vs-player battle and scout reports in one table -- resources found or plundered, troops and forts seen, troops killed and lost, the enemy lord, alliance and city (from the Map Scan). Sort by any column, filter by server, type, lord, alliance, minimum resources or kills and days back, open a report with a click, or save the list as CSV. Fights between your own accounts are hidden unless you untick the box.
+- **Reports window:** the Reports badge on an account opens the game's report boxes (Army / Other, plus the reports kept on this computer) with the opened report under the list; the account's Reports tab is the Report log only.
+- **Academy:** "In progress" / "In progress (other city)" rows at the top of the research list.
+- **Scripts:** `command "..."` runs any script command, its output in `$result`.
+- **warrules:** one alliance-chat message per line, the embassy / gates line, and "No attacks heading to ..." once the attacks are gone.
+
+### Fixes
+- **Stored reports:** only player-vs-player battle and scout reports are kept now, with their details; the rest (transports, Barbarian fights, notices) is no longer saved, and what was saved is cleared once.
+- **Next Comfort / Next Levy** also count comfort and levy done by goals and scripts, and stay when the game resends the city.
+- **Mail:** line breaks in Compose / Reply / Forward and alliance mail are kept.
+- **City log:** finished research the bot had no record of is reported in red, as in NeatBot.
+- **Reports tab Clear** only clears the log -- it no longer deletes the game's reports.
+
+_Restarts the engine: accounts log in again within about a minute._
+
 ## 0.9.20 (2026-12-04)
 
 ### Fixes
