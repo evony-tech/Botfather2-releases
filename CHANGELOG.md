@@ -2,6 +2,16 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.24 (2026-12-06)
+
+### New
+- **Log pause button** (between the find and clear buttons) on Log, City Log and Reports: the view stays where it is while new lines keep coming in. Scrolling up or highlighting text pauses too; scrolling back to the bottom, clearing the selection or clicking play follows the newest lines again.
+
+### Fixes
+- **Log ✕** now empties the whole Log view, including the city and report lines shown in it, and they stay gone when the window is reopened.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.23 (2026-12-05)
 
 ### New
