@@ -2,6 +2,18 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.25 (2026-12-06)
+
+### New
+- **A fresh install starts with ready-made Prepends and Append goals** (existing installs keep their own).
+- **`build /reset`, `research /reset` and `plan /reset`** work as in NeatBot: the earlier lines of that goal, including the prepends', are dropped and this line's targets are used instead.
+
+### Fixes
+- **Imported Flash goals and scripts** no longer read as one long line (Flash saves them with old-style line breaks), which caused dozens of goal errors per city. Cities already imported are read correctly without importing again.
+- **`config keepvalleys`** is accepted (Botfather2 doesn't act on it yet, and the Goals editor says so).
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.24 (2026-12-06)
 
 ### New
