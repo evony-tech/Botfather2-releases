@@ -2,6 +2,24 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.26 (2026-12-07)
+
+### New
+- **Pinned groups from your old bot folders**: importing from Botfather or Director puts every account that launched from its own bot folder into a pinned group named after the folder. The folder's prepend goals, append goals and startup script come in as named sets, and its CmdParms become the group's (token switches are left out). The default bot folder's goals are offered as the defaults; you're asked before anything is replaced.
+- **Group settings**: the pinned-group popup has a Settings button to rename the group, pick its Prepends, Append and startup script (blank uses the defaults), and edit its CmdParms. Settings > Goals can make named Prepends and Startup scripts.
+- **Startup script (-acs)**: runs in every city of the group's accounts once after each login.
+- **March watchdog**: attack, transport and scout marches that land and stay, or are still marching 10 minutes past their arrival, are recalled once a minute. Reinforcements are never recalled. `config autorecall:0` or an excludelist entry leaves them alone.
+- **Boss online notices**: the server boss and each alliance boss post "Server Boss Online" / "Alliance Boss Online" to the Notices room (or Defense when Notices is empty) when they log in.
+- **Communications timers**: every room posts at most every N seconds, set per room: chats, notices, scout reports and account status once a minute, defense reports every 15 seconds, wheel spins every 5 minutes. Waiting posts are held in memory only and cleared once posted.
+- **Telegram chat pickers**: Communications targets are dropdowns of the server's chats from the shared Telegram info bot's sheet, by chat name (with the chat id), plus Other for a Discord webhook. Refresh chats reads the sheet again; it's read at startup once the Communications module is licensed.
+- **No bot token needed**: a server with a blank Telegram token posts through the shared Telegram info bot.
+- **AI agents' Full control** (Settings > AI agents, off by default): agents can run any bot command or script, read and set goals, and use the app's actions on every account.
+
+### Fixes
+- **A Telegram group the bot was removed from** stops getting posts and is flagged on Communications with the date, instead of failing quietly; Save or the hourly retry picks it up again once the bot is back. A group that became a supergroup is followed to its new chat id.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.25 (2026-12-06)
 
 ### New
