@@ -2,6 +2,22 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.28 (2026-12-07)
+
+### New
+- **Autorun scripts**: when an account logs in, every city whose saved script has a `label autorun` line starts it from that line. Settings > General > Scripts > Enable autorun scripts (on by default). A startup script (-acs) runs instead when the account or its group has one.
+- **Global arguments** (Settings > General > Scripts): `-name value` switches every account gets. Scripts read any argument as `Config.name` -- the account's own extra arguments first, then its pinned group's CmdParms, then the global ones -- plus `Config.username`, `Config.password` and `Config.server`.
+- **Logs, Proxies and Settings** are icon buttons at the right end of the roster's search row, freeing room in the side menu.
+- **Engine stall log**: an engine that stops keeping up for 5 seconds or more writes a STALL line to its log when it starts and when it ends, with memory and load figures.
+
+### Fixes
+- **Reconnects**: only "Another user has logged into your account" waits 28-32 minutes. Any other drop reconnects in 5-20 seconds, slowing to 1-2 minutes and then 2-4 minutes if it keeps failing.
+- **Market monitor**: an account runs one market scan at a time and gives up after 90 seconds, so slow scans no longer pile up inside the engine. A failed scan names the account it used.
+- **NeatBot goal names** such as `npclimit` and `npctroop` are read as `npclimits` and `npctroops` instead of failing the goals.
+- **New-city goals and script from your old bot folders** come in per pinned group when they differ from the main folder's, and the group Settings popup can pick them.
+
+_Restarts the engine: accounts log in again within about a minute._
+
 ## 0.9.27 (2026-12-07)
 
 ### New
