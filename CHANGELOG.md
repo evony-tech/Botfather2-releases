@@ -2,6 +2,17 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.27 (2026-12-07)
+
+### New
+- **Telegram chat pickers work out of the box**: Communications reads the shared Telegram info bot's chat list at startup (and on Refresh chats), so each room's dropdown lists that server's chats by name.
+- **Posting without your own bot token**: a server with a blank Telegram token posts through the shared Telegram info bot to any chat that was set up with /setchat.
+
+### Fixes
+- **Notices dropdown** also lists chats set up under the older "notifications" type first.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.26 (2026-12-07)
 
 ### New
