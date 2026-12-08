@@ -2,6 +2,18 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.30 (2026-12-08)
+
+### New
+- **Chat relay stand-in**: when a server's or an alliance's boss account is offline, on holiday or not chosen, another online account (never one on holiday) relays World or Alliance chat, and the alliance's alerts, so nothing goes quiet. The log says who took over.
+- **Telegram chats checked**: the shared Telegram info bot now checks every registered chat against Telegram -- real chat name, last seen, and a status (good, kicked, not a member, group deleted). The Communications dropdowns offer only chats that are good, and show who registered each one; a saved chat that went bad stays visible and flagged.
+- **Side menu scrolls** when the pinned groups don't fit the window.
+
+### Fixes
+- **Communications showed the wrong Server Boss and Main Alliance** when switching servers -- the dropdown's label kept the previous server's choice. Every dropdown now shows what is actually selected.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.29 (2026-12-07)
 
 ### New
