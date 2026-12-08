@@ -2,6 +2,21 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.31 (2026-12-08)
+
+### New
+- **Side menu arrows**: no scrollbar -- the mouse wheel scrolls the pinned groups, a down arrow shows while more are below and an up arrow once scrolled down.
+- **Scripts can call a link**: `call "http://..." {data}` fetches the script a server answers (the data goes as the link's query) and runs it, as the original bot did. Dates have `.time`, `.hours`, `.fullYear` and the rest.
+- **Amounts in t and q**: trillion and quadrillion are read everywhere goals and scripts take k, m and b.
+- **The log names accounts as server|lord name** instead of their email.
+
+### Fixes
+- **Closing or updating the app dropped every account** (0.9.29 and 0.9.30): the engines crashed as the app went away instead of keeping the accounts online. They now stay online across a close or an update. This update itself restarts the engines one last time.
+- **Resource transfers sent half loads**: each transport was counted at its base load instead of the city's Logistics, so 100,000 transports took 500m instead of 1b. A Haunted Castle buff now also counts (125,000 transports a march).
+- **keepresources refused a maximum batch** (`keepresources nc w:40m 1m 20m c`); it takes minBatch, maxBatch and a troop type as before. Goal errors on lines using %variables% say what the line read as, and a requestresources line missing its city says so.
+
+_Restarts the engine: accounts log in again within about a minute._
+
 ## 0.9.30 (2026-12-08)
 
 ### New
