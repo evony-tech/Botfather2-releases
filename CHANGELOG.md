@@ -2,6 +2,23 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.29 (2026-12-07)
+
+### New
+- **Back up everything / Restore everything** (Settings > Data): every database, setting, account cache and the window layout in one zip, made while your accounts keep playing -- to move Botfather2 to another computer, Windows or Linux. Logs and caches stay out, and so does the license key: a restore keeps the key of the computer it's restored on. A restore restarts Botfather2 with Auto Start off, so no account logs in until you tick it.
+- **Roster Backup task**: a dated copy of the roster every day (Settings > Tasks), into a folder you pick in Settings > Data, keeping the newest 7 (or as many as you set). The Backup roster button stays.
+- **Communications and Tasks** moved from the side menu into Settings tabs.
+- **Chat**: Send shows "Sending…" and says why when a message didn't go out -- the game's refusal, or no answer from the account's engine in 15 seconds. Enter sends.
+- **AI agents' activity** lists accounts as server|lord name.
+- **Scripts** read `Config.<name>` in any capitalisation (`Config.friendsOnly` reads `-friendsonly`).
+
+### Fixes
+- **Engines no longer freeze when the app is slow to read from them**: an engine used to stop answering everything -- game heartbeats included, so the server dropped all its accounts -- whenever the app fell behind or had closed. Engine messages are now queued and written by one thread; an engine whose app stops reading for 30 seconds lets go of it and keeps its accounts online, so a restarted or updated app can pick the engines up again. The app logs when its own main loop is stuck.
+- **The update banner** pushes the page down instead of covering its top line.
+- **Readability**: the heroes' Buff button in the Classic Gold and Classic themes, the Logs/Proxies/Settings icons on hover in dark themes, and the Settings tabs in Classic Gold.
+
+_Restarts the engine: accounts log in again within about a minute._
+
 ## 0.9.28 (2026-12-07)
 
 ### New
