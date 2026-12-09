@@ -2,6 +2,54 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.36 (2026-12-09)
+
+### New
+- **Logs / Proxies / Settings** buttons moved from the Roster toolbar up into the main title bar, right before Power.
+- **Google Sheet sync success message:** when an account's data finishes syncing, the log now shows the exact troop and resource totals that were sent, plus a colorful confirmation line.
+- **Settings' Google Sheet URL field** is now full width so the whole address is visible, with a **Check** button next to it to confirm the address is reachable before saving.
+- **Settings > AI Agents:** a new "Also allow connections over Tailscale" option lets the local AI-agent connection be reached over your own Tailscale address, not just from this same machine (the access token is still required).
+
+### Fixes
+- **The fleet-maintenance tab's Check button** no longer times out on large fleets -- it now checks accounts in parallel instead of one at a time.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
+## 0.9.35 (2026-12-09)
+
+### Fixes
+- **The fleet-maintenance tab's Check/Start spinner and Cancel button** now sit in the status banner below the fields, not up in the header next to Expand Res/Check/Start/Stop.
+- **The fleet-maintenance tab's Keep gold (floor) and Keep resource (floor) defaults** lowered from 10,000,000,000 to 1,000,000,000.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
+## 0.9.34 (2026-12-08)
+
+### New
+- **Alliance-chat magic-item commands** (issue #21): type a shorthand word in alliance chat -- amp, endurance, fleetfeet, or poison/lost/plague/breakgates with coordinates or a lord name -- and any fleet account that holds the item and is authorized (Settings > Magic item use) tries to use it, then whispers you once it does.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
+## 0.9.33 (2026-12-08)
+
+### New
+- **Monitoring tab now tracks accounts online** (changes constantly) instead of just the roster's total account count, plus the app's own CPU/memory, each engine's own CPU/memory, log file sizes, database sizes, and a running engine-crash count -- all with history, not just a live snapshot.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
+## 0.9.32 (2026-12-08)
+
+### New
+- **Alliance rankings**: a real scan of the game's own alliance rank list, shown on the Alliances view.
+- **Marching tab's Away Location** shows the level/type and coordinates (e.g. "Lvl 5 Barbarian's city (123,456)"), not just the bare name.
+- **Engines card** (Settings > Advanced) shows Botfather2's own live CPU/memory in a row above the per-engine ones, same columns and refresh.
+- **The fleet-maintenance tab**: live selection counts, a spinner and Cancel for Check/Start, wider inputs, clearer runway wording, a centered status banner.
+
+### Fixes
+- **Classic Gold Feasting Hall**: Promote/Fire/Persuade/Release were still white-on-gold and illegible; Demote is now a darker gold instead of orange.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.31 (2026-12-08)
 
 ### New
