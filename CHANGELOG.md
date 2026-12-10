@@ -2,6 +2,19 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.37 (2026-12-09)
+
+### New
+- **Whale Hunter:** when one of your own scouts finds a target with a huge resource pile or production rate, it now posts an alert to your Scout Reports channel (one per location at most once a day).
+- **Defense alert messages** now include the attacker's troop numbers, whether the fight was a win or a loss, and a link to the original report.
+- **Scripts** can call a new `ScoutCoverageGaps()` to list player cities on the map you don't have a recent scout report on -- a failed scout at a coordinate is tracked until a later successful scout clears it.
+
+### Fixes
+- **Boss Online alerts** are now one line instead of two, and no longer show the version number.
+- **Defense alerts** no longer fire false alarms when one of your own accounts attacks or scouts another of your own accounts.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.36 (2026-12-09)
 
 ### New
