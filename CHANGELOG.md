@@ -2,6 +2,17 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.38 (2026-12-10)
+
+### New
+- **Scout reports** can now sync to a dedicated Google Sheet for each server -- every scout, successful or failed, gets its own row (set the sheet's web app address in Settings > Communications).
+
+### Fixes
+- **Accounts should force-relogin far less often** on large fleets -- a slow-but-healthy account connection could previously get mistaken for an unreachable one after an app restart, forcing it to log back in from scratch even though nothing was actually wrong.
+- **Scripts' `ScoutCoverageGaps()`** now returns a plain list of locations instead of full city details, so a script can sort it by distance from its own city and visit the closest one first.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.37 (2026-12-09)
 
 ### New
