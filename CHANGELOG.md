@@ -2,6 +2,13 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.40 (2026-12-10)
+
+### Fixes
+- **Restarting the app no longer triggers a mass-disconnect storm across the fleet.** Every account that needed a fresh login on restart was firing that login at almost the exact same instant, which the game server treated as a flood and kicked; logins are now spaced out so the server never sees them as a burst.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.39 (2026-12-10)
 
 ### New
