@@ -2,6 +2,14 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.41 (2026-12-11)
+
+### Fixes
+- **The engine no longer goes silent long enough for the game server to drop it.** An account with nothing to do between automation cycles was getting disconnected with no warning after a stretch of inactivity; a light background check now keeps the connection active the whole time.
+- **The account Log window no longer shows raw formatting codes** on lines like the Google Sheet sync confirmation after reopening the account panel or reloading -- they render as colored text again, matching how they already looked while freshly arriving live.
+
+_Restarts the engine: accounts log in again within about a minute._
+
 ## 0.9.40 (2026-12-10)
 
 ### Fixes
