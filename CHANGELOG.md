@@ -2,6 +2,25 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.39 (2026-12-10)
+
+### New
+- **A new global "Connection check delay" setting (Settings > Advanced > Engines, default 360 seconds)** declares an account's connection dead and reconnects it if nothing at all comes from the server for that long, even when the underlying connection never actually closed.
+- **Low-loyalty scouting:** scout reports can now flag low-loyalty targets separately, with your own threshold in Settings.
+- **The Edit Account page** has a Pinned group field: remove an account from its pinned group, or move it to a different one, without leaving the page.
+
+### Fixes
+- **Auto Start now relaunches an account you stopped by hand, as long as its Keep Alive switch is on** -- previously a manual stop kept an account stopped no matter what, even with Keep Alive on.
+- **The pin-to-group button** stays visible once an account is pinned instead of disappearing, shows an accent color while pinned, and its tooltip now names the group.
+- **Google Sheet scout-report sync** now logs both successes and failures per account -- previously only some failures were logged, with no way to confirm a sync had worked.
+- **The per-account Log panel** now renders colored/rich log lines properly instead of showing raw markup.
+- **The troop and resource totals block in the log** now starts on its own line instead of running on from the previous line.
+- **The Holiday button's icon** is now legible on every theme, including Classic Gold.
+- **A couple of debug log-category labels (gray, dark brown)** are now legible on the dark and console themes.
+- **Captured cities** are now removed from every scout-report sheet automatically, if they have rows there.
+
+_Restarts the engine: accounts log in again within about a minute._
+
 ## 0.9.38 (2026-12-10)
 
 ### New
