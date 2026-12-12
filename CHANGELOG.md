@@ -2,6 +2,13 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.43 (2026-12-12)
+
+### Fixes
+- **Fixed a restart causing a mass-relogin burst even when nothing actually crashed.** A settings file was being re-read from disk on every single account that came back online instead of being kept in memory, which could briefly freeze the whole app for several seconds at a time right after a restart with many accounts -- long enough for some connections to be treated as dropped and relogin all at once.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.42 (2026-12-12)
 
 ### Fixes
