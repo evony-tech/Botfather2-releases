@@ -2,6 +2,13 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.46 (2026-12-12)
+
+### Fixes
+- **Fixed the real cause of the rare post-restart freeze** (0.9.44/0.9.45 were diagnostics, not the fix): the goal engine's own 10-second timer had no guard against overlapping runs, so if one run fell behind waiting on an engine reply during a mass-reconnect, the next one piled on top of it anyway -- and the one after that -- until the pileup itself froze everything. It now simply skips a run if the last one is still going, the same way the auto-start/auto-stop timer already did.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.45 (2026-12-12)
 
 ### Fixes
