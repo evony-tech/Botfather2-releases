@@ -2,6 +2,14 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.42 (2026-12-12)
+
+### Fixes
+- **Fixed a crash in the market-order automation tool when an account disconnected mid-post** -- it now logs a clear "not connected" message instead of a raw error.
+- **The market-order automation tool now logs clearly when a city's resting-order slots are already full**, instead of staying silent either way -- previously there was no way to tell a healthy run apart from one quietly stuck.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.41 (2026-12-11)
 
 ### Fixes
