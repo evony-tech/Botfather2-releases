@@ -2,6 +2,13 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.44 (2026-12-12)
+
+### Fixes
+- **Added diagnostics for a rare, brief freeze some restarts can still hit** (the one from 0.9.43 wasn't a full fix) -- the app now logs exactly which slow operation caused it, so the next one can be fixed directly instead of guessed at.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.43 (2026-12-12)
 
 ### Fixes
