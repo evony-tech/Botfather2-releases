@@ -2,6 +2,19 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.47 (2026-12-18)
+
+### Fixes
+- **Releasing a captured hero from the Feasting Hall didn't update the list** -- it said the release worked, but the hero stayed listed until the next full refresh. Fixed the same way an earlier release fixed the matching bug for firing a hero.
+- **A script with an `if condition goto label` line could be wrongly refused** as an invalid assignment (e.g. "if ++attempts < 10 goto getDetails"), because the word "if" was briefly mistaken for a variable name before the script's real logic even looked at the line.
+- **`config buildnpc` built new cities but never gave them back.** An unannounced internal floor was refusing to abandon any city on a 2-or-fewer-city account -- exactly the case of a home city plus one newly-built one. Removed; abandoning a built city now only checks what was actually asked for: no heroes inside, nothing built beyond the Town Hall and Walls, no troops besides up to 250 workers, and no more than 1 million total resources.
+- **The Console theme's status-colored rows and dropdown hover now only recolor the text, not the background** -- the mayor row turns yellow, the captured-hero row turns bright red, and dropdown hover/selection turns green, all without painting a background block behind them. This also fixes every OTHER dropdown in the app (not just the theme picker) to use the same themed hover instead of the browser's own unstyled blue highlight.
+- **Putting an account on holiday showed a cramped, easily-clipped per-city table.** Replaced with a single status line that always fits: what it's doing right now, and a live countdown to completion. The button that stops a holiday run partway through is now clearly labelled Cancel.
+- **Canceling a running market automation job gave no sign it was working** -- it looked stuck until it finally finished. It now cancels every open order at once instead of one at a time, and shows live progress while stopping.
+- **Market automation never shows as silently off after a restart** -- it still never auto-resumes (your settings are kept for when you start it again), but the account page now says so plainly instead of leaving you to notice on your own.
+
+_Restarts the engine: accounts log in again within about a minute._
+
 ## 0.9.46 (2026-12-12)
 
 ### Fixes
