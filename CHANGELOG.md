@@ -2,6 +2,20 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.49 (2026-12-18)
+
+### New
+- **Tailscale setup, right from Settings > Advanced** -- the app already let an AI agent reach it over your own Tailscale network, but you had to set Tailscale up yourself first. Now there's a Tailscale card right there: it tells you if Tailscale isn't installed yet (with a download link), and once it is, one button starts sign-in (Google, Microsoft, GitHub or Apple -- whichever you already use) and shows your connected status and address once you're done.
+- **Export Diagnostic Logs** (Settings > Advanced) -- one button bundles your recent app and engine logs, memory/CPU history, your settings and some basic info about your computer into a single zip file, ready to save and share when something needs diagnosing. Passwords, API tokens, your license key and any login credentials are blanked out first -- it's safe to hand over.
+
+### Fixes
+- **The roster grid's header row could show a strip of the wrong background color underneath it once you scrolled past the first screenful of accounts.** The header no longer scrolls with the grid at all, so this can't happen.
+- **The account log window's parchment-style background and border (Classic Gold and NeatBot themes) only covered the first screenful of log lines** -- scrolling further showed a different-colored background poking out from underneath. It now covers the whole log, however long it gets.
+- **The roster grid's per-row Delete button is gone** -- deleting from the grid is now a right-click away ("Delete Account(s)..."), and a new Delete Account button lives in the Edit Account window instead, so one careless click next to Edit can't remove an account by accident.
+- **The "Load" dropdown on the account page's Goals and Scripts tabs could open mostly hidden below the panel**, forcing you to scroll down just to see your own saved slots. It now always opens fully visible, on top of everything else in that panel.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.48 (2026-12-18)
 
 ### New
