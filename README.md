@@ -149,4 +149,21 @@ Connect Claude Code, Claude Desktop or any MCP client to read your fleet's state
 
 Botfather2 is in **beta**: versions are `0.9.x` until the first full release, `1.0.0`. Each release's notes on the [Releases page](../../releases) list what changed.
 
-Settings → Advanced → **Engines** sets how many accounts one engine process hosts (25 by default). It also shows this computer's memory and CPU, and roughly how many more accounts would fit.
+Settings → Advanced → **Engines** sets how many accounts one engine process hosts (10 by default). It also shows this computer's memory and CPU, and roughly how many more accounts would fit.
+
+---
+
+## Starting automatically
+
+**Settings → Startup → "Start Botfather2 when you log in"** adds Botfather2 to your Windows or Linux login items, so it's running again without you having to open it by hand after a reboot. The checkbox always reflects what's actually set up (a Windows registry entry, or a Linux autostart file) rather than a separate saved preference, so it can't drift from what will really happen at your next login.
+
+For keeping Botfather2 itself running continuously -- automatically reopening it if it crashes, and optionally detecting and recovering from a frozen window -- see [`docs/WATCHDOG.md`](docs/WATCHDOG.md) and [`docs/HANG_DETECTION.md`](docs/HANG_DETECTION.md) (Windows, a short one-time setup, not required to use the app).
+
+---
+
+## Screenshots
+
+| Roster | Account page |
+| --- | --- |
+| ![Roster grid](docs/screenshots/roster-grid.png) | ![Account page](docs/screenshots/account-page.png) |
+

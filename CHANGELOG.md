@@ -2,6 +2,20 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.48 (2026-12-18)
+
+### New
+- **Start Botfather2 when you log in** (Settings > Startup) -- adds it to your Windows or Linux login items, so it reopens on its own after a reboot without you having to launch it by hand.
+- **A restart banner for scripts in progress now has a one-click Resume**, alongside the existing Review (go through accounts one at a time) and Dismiss (close the banner, resume nothing): Resume picks up every saved script right where it left off, all at once.
+- **Hang detection's "Alert only" option now actually does something different from "Kill and restart automatically"** -- previously both behaved the same; Alert only now logs the stale heartbeat without killing the process, useful for checking your timing before trusting it to act.
+
+### Fixes
+- **Stopping an account from the roster grid looked like it did nothing** if Keep Alive was checked for it -- it silently relaunched the account almost immediately (Keep Alive overriding a manual Stop, by design), with no visible sign anything had happened. The roster grid's Stop button now turns into a yellow "restarting" button for that whole window, and the account's own log says plainly that Keep Alive relaunched it.
+- **Using an item from the account page's Items list never said what you got** -- a toast just said "Used Aries Amulet" and the city log said "...-> ok", with the actual prize nowhere to be found. The city log now shows what was won, the same way the script `useitem` command already did.
+- **Several usable items had no Use button** -- items that need to go to a city's castle inventory (Speech Text, holiday/costume items) were always sent the way a plain item is, which the game silently rejects. The account page's own Use button now routes castle items correctly, same as scripts already did.
+
+_Restarts the engine: accounts log in again within about a minute._
+
 ## 0.9.47 (2026-12-18)
 
 ### Fixes
