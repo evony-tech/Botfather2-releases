@@ -2,6 +2,13 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.50 (2026-12-18)
+
+### Fixes
+- **A corrupt or empty cache file for a city could get stuck spamming an error in the logs forever and silently skip updating that city's cached data.** This was traced to production and fixed at the root: a bad cache file is now treated as if it never existed, so the real write still happens and the bad file heals itself the moment that city updates again -- nothing to clean up by hand.
+
+_Restarts the engine: accounts log in again within about a minute._
+
 ## 0.9.49 (2026-12-18)
 
 ### New
