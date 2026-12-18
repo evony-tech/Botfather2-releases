@@ -2,6 +2,18 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.51 (2026-12-18)
+
+### New
+- **Real terrain/castle art on the main Map page** -- the full-server map now has an art/color toggle next to "Whole map", drawing actual terrain and castle art (instead of flat colored squares) when you're zoomed in enough to see it, with the usual alliance-relation coloring kept as an outline on top.
+
+### Fixes
+- **The per-account Map tab's black loading screen now shows a spinner** instead of just the word "Loading..." tucked into a button -- easier to tell something's actually happening.
+- **Opening a city's Map tab should no longer take close to a minute.** The area around each of your cities is now fetched and cached automatically right after that account logs in (the same trick the original NeatBot client used), so by the time you open the Map tab it's usually already warm instead of queuing behind everything else that account is doing.
+- The per-account Map tab's art/color toggle was removed -- that page is flat-color-only now; the real-art toggle moved to the main Map page instead (see above).
+
+_Restarts the engine: accounts log in again within about a minute._
+
 ## 0.9.50 (2026-12-18)
 
 ### Fixes
