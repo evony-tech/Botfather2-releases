@@ -2,6 +2,18 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.56 (2026-12-20)
+
+### New
+- Settings > Advanced > Engines now has a **Force Kill** button per engine -- kills it outright with no graceful-shutdown wait, for one that has stopped answering requests entirely rather than one that is merely slow -- and relaunches whichever accounts were on it. Reachable from the AI agent / MCP side too.
+- **Stray/leftover engine processes can now be cleaned up in one call** instead of one at a time, and are noticed even if they show up while the app is already running rather than only at its own startup.
+
+### Fixes
+- **Fixed the roster grid's column header drifting out of alignment with the body again** -- two separate resize watchers could race and silently undo each other's width; the header now always wins that race. Also dropped the "Actions" text label from that column -- the icons already speak for themselves.
+- Stopping an account now actually confirms the engine closed the connection instead of always reporting success -- a stuck/unresponsive engine correctly reports that it did not stop, rather than silently pretending it did.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.55 (2026-12-20)
 
 ### Fixes
