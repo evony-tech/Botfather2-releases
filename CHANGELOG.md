@@ -2,6 +2,13 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.55 (2026-12-20)
+
+### Fixes
+- **A script's `walldefense` build now uses whatever fortified space is actually free**, instead of failing outright when it is refused for asking more than fits. `walldefense tre 11000` against a city with only, say, 2,000 slots free now builds those 2,000 rather than building nothing -- matching how the scheduled goal engine (and NeatBot) have always handled the same refusal.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.54 (2026-12-19)
 
 ### Fixes
