@@ -2,6 +2,22 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.52 (2026-12-19)
+
+### New
+- **Account Details → Items: teleporters are usable now.** Random Teleport offers a dropdown (default "Random", or pick a specific state); Adv Teleport and War Teleport take the coordinates you type in. A failed attempt is toasted and the box stays open to retry; a successful one updates that city's info and map the normal way.
+- **Account Details → Items: more items are usable.** Civil Code and Speech Text, the 8 production buffs (Plowshares/Iron Rake, Arch Saw/Double Saw, Quarrying Tools/Adv Quarrying Tools, Blower/Blast Furnace), the three Lockboxes (only once you hold the matching key), and Crest of the Hunt / Chest of Hunt (gift items, same toast-what-you-won flow as the Aries Amulet).
+- **Account Details: a "Web Login" button** opens that account's real web/Flash login in NeatFlashBrowser -- the same thing the original Botfather's roster "Login via web browser" did -- without touching its connection here.
+- **AI agents: an opt-in "Also allow connections from this LAN" toggle**, alongside the existing Tailscale one, in Settings → AI agents. Off by default, asks you to confirm the risk before turning on -- any other device on your private network (not just this machine or your tailnet) could then try to connect; the bearer token is still required either way.
+
+### Fixes
+- **Feasting Hall: the Buff button now shows for a mayor hero too** -- it was only ever being drawn for an idle (non-mayor) hero, even when the mayor held the matching attribute item.
+- **Roster grid no longer gains a horizontal scrollbar by default** -- columns still at their default width now shrink to fit the window the way they used to, instead of forcing an overflow; a column you've resized by hand is left alone.
+- **The goals/scripts dropdown no longer closes itself while the Log panel scrolls underneath it** -- it was reacting to ANY scroll on the page, not just one that could have actually moved it.
+- Added diagnostics for the "Stop takes a long time" / "Scripts box won't take keystrokes" reports (not a fix by itself, and off by default -- enable it in Settings → Advanced): slow store saves and main-process stalls are logged to slow-writes.log, included in Settings → Advanced → Diagnostics' exported zip.
+
+_Restarts the engine: accounts log in again within about a minute._
+
 ## 0.9.51 (2026-12-18)
 
 ### New
