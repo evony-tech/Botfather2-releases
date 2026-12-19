@@ -2,6 +2,13 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.53 (2026-12-19)
+
+### Fixes
+- **City state could occasionally become inconsistent, or briefly throw an error in the log, on an account with very frequent market activity.** A background update and a status read could land at the exact same instant and corrupt each other's view of a city's fields -- fixed with the same lock-and-copy pattern already used for armies, chat, and battle reports.
+
+_Restarts the engine: accounts log in again within about a minute._
+
 ## 0.9.52 (2026-12-19)
 
 ### New
