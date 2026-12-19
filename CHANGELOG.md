@@ -2,6 +2,13 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.54 (2026-12-19)
+
+### Fixes
+- **Fixed a crash on startup that could show 0 accounts in the roster** even though they were all still there -- a bad entry in this page's own changelog data threw an error that, unhandled, stopped the rest of the window's startup script from running at all. The same bug would also have shown a license-status error in the background. Both are now also hardened so a future data mistake here can't take the rest of the app down with it.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.53 (2026-12-19)
 
 ### Fixes
