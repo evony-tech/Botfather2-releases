@@ -2,6 +2,13 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.61 (2026-12-20)
+
+### New
+- Replaced 0.9.60’s overloaded config monitorarmy:<secs> with a separate key, config monitorarmies:<mins> (minutes, fractional allowed -- monitorarmies:0.25 is 15 seconds out), checking an npc-attack wave once right before it lands. config monitorarmy:1 goes back to meaning exactly what it always did -- every pass, no window -- so anyone already using it keeps the original behaviour unchanged.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.60 (2026-12-20)
 
 ### New
