@@ -2,6 +2,16 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.59 (2026-12-20)
+
+### New
+- config monitorarmy:1 now does something real (NeatBot’s own wiki said it never did) -- a live ownership re-check on every still-marching npc-attack wave, recalling it the moment the game says a real player holds the target now instead of an npc.
+
+### Fixes
+- **NPC farming could attack a real player’s city believing it was still an npc camp.** The map cache behind npc targeting refreshes each block only every 2+ hours; if a player settled a tile the cache still called an npc, nothing re-checked before the army left. Every npc attack now does a live ownership check right before it fires and refuses to send if the target is no longer an npc.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.58 (2026-12-20)
 
 ### New
