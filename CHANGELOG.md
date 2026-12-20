@@ -2,6 +2,16 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.57 (2026-12-20)
+
+### New
+- Slow `goalScheduler` ticks now log a full phase breakdown -- `Goals.parseGoals()`, the per-account heroes-keepalive network call, marchWatch, decide+act (watch/comfort/build), trainingHero, and scoutWatch -- instead of just a total and the parse time. The point is finding which phase actually dominates a slow tick instead of guessing.
+
+### Fixes
+- **NPC farming was sending roughly 10-17x too few transports** for a full clear, at every level except 10 (which most goal scripts already override by hand). The old sizing used a guessed, never-verified "INFERRED" loot-per-level table; it is now a direct port of NeatBot’s own verified transport-count table and formula (level 5 at maxed Logistics now sends exactly 400 transports, matching the wiki’s own worked example, instead of 37-40).
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.56 (2026-12-20)
 
 ### New
