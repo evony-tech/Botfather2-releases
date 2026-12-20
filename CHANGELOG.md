@@ -2,6 +2,14 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.58 (2026-12-20)
+
+### New
+- The `goalScheduler` slow-tick log now breaks `decide+act` down further into `_mapGround` (the engine map-scan for NPC/valley targeting) vs `R.focusCity` (the actual per-city decide/build/watch/comfort logic) -- narrowing WHICH half of the biggest phase actually dominates a slow tick.
+- All of this per-phase tick timing is now gated behind Settings → Advanced → Diagnostics (renamed from "Slow-write diagnostics", which it still also covers) -- off by default, so nothing pays extra Date.now() calls for a slow tick unless you’ve turned it on.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.57 (2026-12-20)
 
 ### New
