@@ -2,6 +2,14 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.62 (2026-12-20)
+
+### Fixes
+- The roster grid’s Stop button (and the Engines card’s per-engine Stop) now actually holds an account stopped even when Keep Alive is checked -- it used to get relaunched again within ~15 seconds, making Stop look like it did nothing. It still sends the real engine disconnect signal it always did; the only change is that Keep Alive no longer immediately undoes it.
+- The account-detail window’s own titlebar power button used to be wired to "stop every account and quit Botfather2 entirely" -- surprising and dangerous from a single-account window. It now stops just that one account, disconnects it, and closes the window. The main window’s titlebar power button is unchanged.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.61 (2026-12-20)
 
 ### New
