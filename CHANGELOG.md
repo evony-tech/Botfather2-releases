@@ -2,6 +2,13 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.67 (2026-12-21)
+
+### Fixes
+- Found a second, more specific tick-pileup contributor: one account’s own cities were dispatched through a plain, uncapped Promise.all, so an account with ~10 cities could fire up to 10 simultaneous requests down its own single engine connection at once -- independent of (and apparently bigger than) the 20-account cap from 0.9.64. Capped to 3 cities in flight per account at a time, the same bounded-pool approach as the account-level cap.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.66 (2026-12-21)
 
 ### New
