@@ -2,6 +2,13 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.65 (2026-12-20)
+
+### Fixes
+- Reverted 0.9.62’s "Stop always wins over Keep Alive, forever" change. Clicking Stop still fully disconnects the account and the roster row now visibly flips to a Start button right away (the real bug -- it silently kept showing Stop/online before, even though the disconnect had actually happened) -- but Keep Alive, if checked, relaunches it on its own again within a minute, same as before 0.9.62.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.64 (2026-12-20)
 
 ### Fixes
