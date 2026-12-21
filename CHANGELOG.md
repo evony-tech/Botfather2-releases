@@ -2,6 +2,13 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.66 (2026-12-21)
+
+### New
+- Diagnostics: the slow-tick log line now breaks R.focusCity’s own time down by its ~14 sub-goal planners (war, troop, build, research, modules, heroes, npc, upkeep, valley, and more), highest first -- only with Settings > Advanced > Diagnostics on, same as every other timing added this session.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.65 (2026-12-20)
 
 ### Fixes
