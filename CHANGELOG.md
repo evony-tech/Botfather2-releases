@@ -2,6 +2,13 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.64 (2026-12-20)
+
+### Fixes
+- Found the actual tick-pileup root cause by reading production’s own Diagnostics output: every account’s own engine round trip fired at the exact same instant, every tick, with no cap -- fine at a few dozen accounts, overwhelming at production’s real fleet size. Each tick now runs at most 20 accounts’ own round trips at once instead of all of them simultaneously, removing the self-inflicted contention. The 2026-12-12 single-tick-at-a-time guard is unchanged -- this caps concurrency WITHIN one tick, not how often ticks run.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.63 (2026-12-20)
 
 ### Fixes
