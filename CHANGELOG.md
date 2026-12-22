@@ -2,6 +2,13 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.68 (2026-12-21)
+
+### Fixes
+- Found 0.9.67 had gone completely dark within an hour of shipping: a single account or city whose own round trip never settles (a hang, not a throw) stuck the per-account/city concurrency pools that same release added, which silently stuck the WHOLE fleet forever with nothing logged (the only top-level catch was a bare no-op). Added a generous give-up timeout around every account’s and every city’s own tick so one stuck one can never block the rest again, and the top-level catch now actually logs instead of swallowing silently.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.67 (2026-12-21)
 
 ### Fixes
