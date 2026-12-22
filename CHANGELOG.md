@@ -2,6 +2,14 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.69 (2026-12-22)
+
+### New
+- Diagnostics: the ‘troop’ bucket in the slow-tick breakdown is now 7 (readTraining, the other reads, fort-cost reads, Wall reads, the pure planning math, runMayor, and the actual troop send) instead of one lump sum, so a slow tick finally says whether it was the real network round trips or the planning math.
+- Diagnostics: when a troop goal reports “waiting on a free barracks queue slot”, the City Log now also prints what the barracks read actually held at that moment (capacity/free/idle per plot), so a live mismatch between what the bot believes and what the server’s queue really has is visible without an engine-level read.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.68 (2026-12-21)
 
 ### Fixes
