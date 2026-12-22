@@ -2,6 +2,15 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.71 (2026-12-22)
+
+### New
+- Settings default (hero goals): "keepheroes"/"keepcapturedheroes" now mean "keep everyone" whenever a city has neither line at all, instead of silently falling back to a built-in threshold that could still fire or release a hero. Add an explicit keepheroes/keepcapturedheroes line to any city where you want heroes fired or captured heroes released.
+- Scripts tab: added Save As (a name field + button next to Save) to save the text box under a name anyone can load from any account/city, independent of that city’s own 0-9 saved slots. The Load control now also lets you type a few letters to filter, matching both named scripts and your own numbered slots.
+- Marching tab: "Mission"/"Away Location" columns renamed to "Army"/"Target" (NeatBot’s own wording), and the Target cell now reads like NeatBot’s own, e.g. "Barbarian’s city NPC 5 (506,655)" for an NPC camp.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.70 (2026-12-22)
 
 ### Fixes
