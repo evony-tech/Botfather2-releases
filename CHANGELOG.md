@@ -2,6 +2,13 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.70 (2026-12-22)
+
+### Fixes
+- Fixed: typing into the Goals or Scripts text box could silently stop working (backspace/delete still worked, but new characters did not land, and the cursor seemed to disappear) on an account with a lot of real activity. A live update unrelated to either editor was rebuilding the text box out from under an in-progress keystroke; it now leaves the text box alone while you are actively editing it.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.69 (2026-12-22)
 
 ### New
