@@ -2,6 +2,20 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.75 (2026-12-23)
+
+### New
+- The engine (AmfClient) now carries its own version number, separate from the app’s. The Engines card (Settings > Advanced) flags any already-running engine whose own version is behind what a fresh one would start with as needing a restart to pick up the latest engine code -- not just when the app itself updated, since most app releases don’t touch the engine at all.
+
+_Restarts the engine: accounts log in again within about a minute._
+
+## 0.9.74 (2026-12-23)
+
+### Fixes
+- Fixed a gap in 0.9.73’s Marching tab NPC-level fetch: a single empty server reply for a field could get remembered as "no level here" for the rest of the session, bringing back the exact "no level shown" problem permanently for that one target. It’s no longer remembered unless the server actually answers with something, and the NPC word no longer depends on one particular piece of that answer being present.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.73 (2026-12-23)
 
 ### Fixes
