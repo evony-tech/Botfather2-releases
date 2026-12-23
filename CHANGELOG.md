@@ -2,6 +2,13 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.73 (2026-12-23)
+
+### Fixes
+- Fixed: the Marching tab’s Target column could show a Barbarian/NPC camp as just its name and coordinates, with no level, for any march outside whatever box the Map tab had most recently been pointed at. Marching now fetches that one field’s own info in the background when it needs it, so the level shows up once that answer lands.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.72 (2026-12-22)
 
 ### New
