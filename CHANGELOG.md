@@ -2,6 +2,14 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.72 (2026-12-22)
+
+### New
+- Scripts tab: Save As no longer has its own name field -- it saves whatever is currently typed into the Load box right next to Save.
+- Scripts tab: the Load box now shows a city’s own 0-9 script positions as just their plain digit, matching NeatBot, instead of the full internal account/city label.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.71 (2026-12-22)
 
 ### New
