@@ -2,6 +2,13 @@
 
 Every Botfather2 beta release (0.9.x), newest first. Downloads are on the [Releases page](https://github.com/evony-tech/Botfather2-releases/releases).
 
+## 0.9.76 (2026-12-24)
+
+### Fixes
+- **Troop training is noticeably faster to decide now** -- the goal engine used to re-read every city's full barracks queue from the server on every single tick, even when nothing in it could have changed. It now keeps its own running picture of each barracks (seeded by the last real read, updated immediately after the bot's own training/cancel orders) and only asks the server again when something could actually be different -- the first time it looks at a city, a periodic safety re-check every 10 minutes, or once a queued batch's own predicted finish time has passed.
+
+_Restarts only the app window; accounts on a detached engine stay online._
+
 ## 0.9.75 (2026-12-23)
 
 ### New
